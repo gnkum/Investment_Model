@@ -5,3 +5,4 @@ joblib
 shap
 plotly
 scikit-learn
+xgboost
